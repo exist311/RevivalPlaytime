@@ -1,7 +1,4 @@
-/* ==========================================================
-   Revival: логика сайта
-   Язык, конфиг, меню, анимации, рендер FAQ / Guides
-   ========================================================== */
+
 (function () {
   "use strict";
 
@@ -10,7 +7,6 @@
   const PAGE = document.body.dataset.page || "";
   const REDUCE = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  /* ---------- Язык ---------- */
   const LANGS = ["en", "ru", "es", "it", "fr"];
   const LOCALES = { en: "en-US", ru: "ru-RU", es: "es-ES", it: "it-IT", fr: "fr-FR" };
   let lang = (function () {
@@ -30,7 +26,6 @@
   const pick = (obj) => (obj ? obj[lang] || obj.en || "" : "");
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
-  /* Мини-разметка в ответах: пустая строка = абзац, [текст](ссылка) = ссылка, cfg:ключ = значение из config.js */
   function rich(text) {
     return String(text)
       .split(/\n\n/)
@@ -42,7 +37,6 @@
       .join("");
   }
 
-  /* ---------- Иконки ---------- */
   const ICONS = {
     toybox: '<path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z"/><path d="m3 7 9 5 9-5M12 12v10"/>',
     shop: '<path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>',
@@ -72,8 +66,7 @@
       el.dataset.done = "1";
     });
   }
-
-  /* ---------- Разбивка заголовка на буквы для анимации ---------- */
+   
   function splitLetters(el) {
     const text = el.textContent.trim();
     el.setAttribute("aria-label", text);
@@ -95,7 +88,6 @@
     });
   }
 
-  /* ---------- Применение статических строк и конфига ---------- */
   function fmtDate(iso) {
     const d = new Date(iso + "T00:00:00");
     if (isNaN(d)) return iso;
@@ -135,7 +127,6 @@
     renderDynamic();
   }
 
-  /* ---------- Шапка и меню ---------- */
   function initHeader() {
     const header = document.querySelector(".site-header");
     const nav = document.getElementById("nav");
@@ -168,7 +159,6 @@
     document.querySelectorAll(".lang button").forEach((b) => b.addEventListener("click", () => setLang(b.dataset.lang)));
   }
 
-  /* ---------- Появление при скролле ---------- */
   let io = null;
   function observeReveals() {
     const els = document.querySelectorAll(".reveal:not(.in)");
@@ -192,7 +182,6 @@
     els.forEach((el) => io.observe(el));
   }
 
-  /* ---------- Конфетти при нажатии на Download ---------- */
   function confetti(x, y) {
     if (REDUCE) return;
     const canvas = document.createElement("canvas");
@@ -224,7 +213,6 @@
     );
   }
 
-  /* ---------- Данные ---------- */
   const cache = {};
   function load(path) {
     if (!cache[path]) {
@@ -237,7 +225,6 @@
   }
   const failed = (el) => { if (el) el.innerHTML = '<p class="empty">' + esc(t("err.load")) + "</p>"; };
 
-  /* ---------- Аккордеон ---------- */
   const openIds = new Set();
 
   function qaHTML(item) {
@@ -276,7 +263,6 @@
     }
   }
 
-  /* ---------- FAQ (полная страница) ---------- */
   function renderFaq(data) {
     const root = document.getElementById("faq");
     const chips = document.getElementById("faq-chips");
@@ -291,7 +277,6 @@
     observeReveals();
   }
 
-  /* ---------- FAQ-тизер на главной ---------- */
   function renderTeaser(data) {
     const root = document.getElementById("faq-teaser");
     if (!root) return;
@@ -301,8 +286,7 @@
     bindAccordion(root);
     observeReveals();
   }
-
-  /* ---------- Гайды ---------- */
+   
   let guideCat = "all";
   function renderGuides(data) {
     const root = document.getElementById("guides");
@@ -351,7 +335,6 @@
     observeReveals();
   }
 
-  /* ---------- Загрузка страниц ---------- */
   let faqData = null, guidesData = null;
 
   function renderDynamic() {
@@ -369,7 +352,6 @@
     }
   }
 
-  /* ---------- Видео-фон: если файла нет, показываем градиент ---------- */
   function initVideo() {
     document.querySelectorAll(".hero__video").forEach((v) => {
       const src = v.querySelector("source");
@@ -380,7 +362,6 @@
     });
   }
 
-  /* ---------- Старт ---------- */
   function init() {
     applyStatic();
     initHeader();
