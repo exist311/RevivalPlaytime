@@ -5,7 +5,7 @@
 window.REVIVAL_CONFIG = {
   // Прямая ссылка на скачивание (Google Drive). 
   // Формат: https://drive.google.com/uc?export=download&id=ID_ФАЙЛА https://drive.google.com/file/d/1-n3k3LzmzDx6nUBqtaQXmnYQnX5IJqvq/view?usp=sharing
-  downloadUrl: "https://www.dropbox.com/scl/fi/3l6xvawfar4ca1avxm4fo/RevivalLauncherV0162.zip?rlkey=l6hmey7vyobks3e3yxbi2z43r&st=ofvlg805&dl=1",
+  downloadUrl: "https://github.com/exist311/RevivalPlaytime/releases/latest/download/RevivalLauncher.zip",
 
   // Заглушки: заменишь, когда создашь сервер и канал
   discordUrl: "https://discord.gg/f5cxUKTb4B",
