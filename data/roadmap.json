@@ -1,0 +1,53 @@
+{
+  "progress": 17,
+  "sections": [
+    {
+      "id": "done",
+      "icon": "check",
+      "title": { "en": "Done", "ru": "Готово" },
+      "items": [
+        { "title": { "en": "Launcher", "ru": "Лаунчер" }, "desc": { "en": "Install, launch and connect to the community servers.", "ru": "Установка, запуск и подключение к серверам сообщества." } },
+        { "title": { "en": "Backend", "ru": "Бэкенд" }, "desc": { "en": "Account system with strict row-level security.", "ru": "Система аккаунтов с жёсткими политиками доступа." } },
+        { "title": { "en": "Shop", "ru": "Shop" }, "desc": { "en": "Skins and cosmetics in every rarity.", "ru": "Скины и косметика всех редкостей." } },
+        { "title": { "en": "Toy Box", "ru": "Toy Box" }, "desc": { "en": "Seasons and the battle pass.", "ru": "Сезоны и боевой пропуск." } },
+        { "title": { "en": "Tournaments", "ru": "Турниры" }, "desc": { "en": "Leaderboards for players and squads.", "ru": "Топы игроков и сквадов." } },
+        { "title": { "en": "Private messages", "ru": "Личные сообщения" }, "desc": { "en": "Chat with your friends.", "ru": "Общение с друзьями." } },
+        { "title": { "en": "Squads", "ru": "Сквады" }, "desc": { "en": "Team up and climb together.", "ru": "Собирай команду и поднимайтесь вместе." } },
+        { "title": { "en": "Server redirect", "ru": "Подмена сервера" }, "desc": { "en": "The dead official backend is replaced with a local one via hosts and a local certificate.", "ru": "Мёртвый официальный бэкенд заменяется локальным через hosts и локальный сертификат." } }
+      ]
+    },
+    {
+      "id": "progress",
+      "icon": "gear",
+      "title": { "en": "In progress", "ru": "В работе" },
+      "items": [
+        { "title": { "en": "v1.0.0 — config.json", "ru": "v1.0.0 — config.json" }, "desc": { "en": "Custom Supabase and master server overrides.", "ru": "Кастомные оверрайды Supabase и мастер-сервера." } },
+        { "title": { "en": "Open database schema", "ru": "Открытая схема БД" }, "desc": { "en": "Publishing the DB structure and API routes for modders.", "ru": "Публикуем структуру БД и роуты API для моддеров." } },
+        { "title": { "en": "Fixes and stability", "ru": "Фиксы и стабильность" }, "desc": { "en": "Fewer crashes, faster launcher.", "ru": "Меньше вылетов, быстрее лаунчер." } }
+      ]
+    },
+    {
+      "id": "planned",
+      "icon": "calendar",
+      "title": { "en": "Planned — v2.0.0 «NEW REPLAY ERA»", "ru": "В планах — v2.0.0 «NEW REPLAY ERA»" },
+      "items": [
+        { "title": { "en": "UE mod", "ru": "UE-мод" }, "desc": { "en": "The core of the next era: runs inside the game.", "ru": "Ядро новой эры: работает прямо внутри игры." } },
+        { "title": { "en": "Voice chat", "ru": "Голосовой чат" }, "desc": { "en": "Opus over Steam P2P, no extra servers needed.", "ru": "Opus поверх Steam P2P, без лишних серверов." } },
+        { "title": { "en": "Anti-cheat", "ru": "Античит" }, "desc": { "en": "Detects cheat mods and tools like Cheat Engine, flags them and disables the backend for that player.", "ru": "Ловит чит-моды и инструменты вроде Cheat Engine, помечает их и отключает бэкенд для такого игрока." } },
+        { "title": { "en": "Vote kick", "ru": "Голосование за кик" }, "desc": { "en": "The lobby can vote out a cheater or a troublemaker.", "ru": "Лобби может выгнать читера или токсика голосованием." } },
+        { "title": { "en": "One-click mod install", "ru": "Установка мода в один клик" }, "desc": { "en": "A button in the launcher does everything for you.", "ru": "Кнопка в лаунчере делает всё сама." } }
+      ]
+    },
+    {
+      "id": "icebox",
+      "icon": "snow",
+      "title": { "en": "Icebox — v3.0.0 «NEW GAMEPLAY ERA»", "ru": "Может быть — v3.0.0 «NEW GAMEPLAY ERA»" },
+      "items": [
+        { "title": { "en": "Modifiers", "ru": "Модификаторы" }, "desc": { "en": "Easy, Medium and Hardcore mutators rolled for each match.", "ru": "Модификаторы Easy, Medium и Hardcore, выпадающие на каждую катку." } },
+        { "title": { "en": "New maps", "ru": "Новые карты" }, "desc": { "en": "Community-made maps.", "ru": "Карты от сообщества." } },
+        { "title": { "en": "New modes", "ru": "Новые режимы" }, "desc": { "en": "Standart, HIDE-AND-SEEK and PvP.", "ru": "Standart, HIDE-AND-SEEK и PvP." } },
+        { "title": { "en": "In-game shop", "ru": "Магазин внутри игры" }, "desc": { "en": "The shop and inventory open right inside the game.", "ru": "Магазин и инвентарь открываются прямо внутри игры." } }
+      ]
+    }
+  ]
+}

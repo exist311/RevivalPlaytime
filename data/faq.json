@@ -1,0 +1,526 @@
+{
+  "categories": [
+    {
+      "id": "install",
+      "title": {
+        "en": "Installation and launch",
+        "ru": "Установка и запуск",
+        "es": "Instalación e inicio",
+        "it": "Installazione e avvio",
+        "fr": "Installation et lancement"
+      },
+      "items": [
+        {
+          "id": "how-to-install",
+          "teaser": true,
+          "q": {
+            "en": "How do I install the launcher?",
+            "ru": "Как установить лаунчер?",
+            "es": "¿Cómo instalo el launcher?",
+            "it": "Come installo il launcher?",
+            "fr": "Comment installer le launcher ?"
+          },
+          "a": {
+            "en": "Press Download on the home page, save the file and run it. Google Drive may warn that it can't scan the file for viruses. This is normal for large files: choose Download anyway.\n\nA step-by-step video is in [Guides](guides.html).",
+            "ru": "Нажми Download на главной, сохрани файл и запусти его. Google Drive может предупредить, что не может проверить файл на вирусы. Для больших файлов это нормально: выбери «Всё равно скачать».\n\nПошаговое видео лежит в разделе [Гайды](guides.html).",
+            "es": "Pulsa Descargar en la página de inicio, guarda el archivo y ejecútalo. Google Drive puede avisar de que no puede analizar el archivo en busca de virus. Es normal con archivos grandes: elige Descargar de todos modos.\n\nEn [Guías](guides.html) hay un vídeo paso a paso.",
+            "it": "Premi Scarica nella home, salva il file ed eseguilo. Google Drive potrebbe avvisarti che non può controllare la presenza di virus. È normale con i file grandi: scegli Scarica comunque.\n\nNella sezione [Guide](guides.html) c'è un video passo passo.",
+            "fr": "Cliquez sur Télécharger sur la page d'accueil, enregistrez le fichier et exécutez-le. Google Drive peut signaler qu'il ne peut pas analyser le fichier. C'est normal pour les gros fichiers : choisissez Télécharger quand même.\n\nUne vidéo pas à pas se trouve dans [Guides](guides.html)."
+          }
+        },
+        {
+          "id": "antivirus",
+          "teaser": true,
+          "q": {
+            "en": "My antivirus complains or deletes the .exe. What should I do?",
+            "ru": "Антивирус ругается или удаляет exe. Что делать?",
+            "es": "El antivirus se queja o borra el .exe. ¿Qué hago?",
+            "it": "L'antivirus segnala o elimina il file .exe. Cosa faccio?",
+            "fr": "Mon antivirus bloque ou supprime le .exe. Que faire ?"
+          },
+          "a": {
+            "en": "Small projects usually can't afford a code-signing certificate, so antivirus programs and Windows SmartScreen often flag the launcher by mistake.\n\nIf you trust this site, add the launcher folder to your antivirus exclusions and download the file again. In SmartScreen press More info, then Run anyway. If you don't feel comfortable, simply don't run it.",
+            "ru": "У небольших проектов обычно нет платного сертификата подписи кода, поэтому антивирусы и Windows SmartScreen часто ошибочно помечают лаунчер.\n\nЕсли ты доверяешь этому сайту, добавь папку с лаунчером в исключения антивируса и скачай файл заново. В SmartScreen нажми «Подробнее», затем «Выполнить в любом случае». Если тебе неспокойно, просто не запускай.",
+            "es": "Los proyectos pequeños no suelen poder pagar un certificado de firma de código, así que los antivirus y Windows SmartScreen a menudo marcan el launcher por error.\n\nSi confías en este sitio, añade la carpeta del launcher a las exclusiones del antivirus y vuelve a descargar el archivo. En SmartScreen pulsa Más información y luego Ejecutar de todas formas. Si no te convence, simplemente no lo ejecutes.",
+            "it": "I piccoli progetti di solito non possono permettersi un certificato di firma del codice, quindi antivirus e Windows SmartScreen spesso segnalano il launcher per errore.\n\nSe ti fidi di questo sito, aggiungi la cartella del launcher alle esclusioni dell'antivirus e scarica di nuovo il file. In SmartScreen premi Ulteriori informazioni, poi Esegui comunque. Se non ti senti tranquillo, semplicemente non eseguirlo.",
+            "fr": "Les petits projets n'ont généralement pas les moyens d'acheter un certificat de signature de code : les antivirus et Windows SmartScreen signalent donc souvent le launcher à tort.\n\nSi vous faites confiance à ce site, ajoutez le dossier du launcher aux exclusions de votre antivirus et téléchargez de nouveau le fichier. Dans SmartScreen, cliquez sur Informations complémentaires puis Exécuter quand même. En cas de doute, ne le lancez tout simplement pas."
+          }
+        },
+        {
+          "id": "manual-update",
+          "teaser": true,
+          "q": {
+            "en": "Why does it say I need to update manually?",
+            "ru": "Почему просит обновить версию вручную?",
+            "es": "¿Por qué me pide actualizar manualmente?",
+            "it": "Perché mi chiede di aggiornare manualmente?",
+            "fr": "Pourquoi dois-je faire la mise à jour à la main ?"
+          },
+          "a": {
+            "en": "The launcher can't update itself yet. When a new version comes out, download it again with the Download button and replace the old file.",
+            "ru": "Лаунчер пока не умеет обновляться сам. Когда выходит новая версия, скачай её заново кнопкой Download и замени старый файл.",
+            "es": "El launcher todavía no se actualiza solo. Cuando salga una versión nueva, descárgala otra vez con el botón Descargar y sustituye el archivo antiguo.",
+            "it": "Il launcher non è ancora in grado di aggiornarsi da solo. Quando esce una nuova versione, scaricala di nuovo con il pulsante Scarica e sostituisci il vecchio file.",
+            "fr": "Le launcher ne sait pas encore se mettre à jour tout seul. Quand une nouvelle version sort, retéléchargez-la avec le bouton Télécharger et remplacez l'ancien fichier."
+          }
+        },
+        {
+          "id": "not-starting",
+          "q": {
+            "en": "The launcher doesn't start. What should I check?",
+            "ru": "Лаунчер не запускается. Что проверить?",
+            "es": "El launcher no se abre. ¿Qué compruebo?",
+            "it": "Il launcher non si avvia. Cosa controllo?",
+            "fr": "Le launcher ne démarre pas. Que vérifier ?"
+          },
+          "a": {
+            "en": "1. Check that the file wasn't deleted or quarantined by your antivirus.\n\n2. Make sure you have Windows 10/11 x64 and an internet connection.\n\n3. Try running it as administrator.\n\n4. Download the latest version.\n\nStill stuck? Send a screenshot of the error in [Discord](cfg:discordUrl).",
+            "ru": "1. Проверь, что антивирус не удалил файл и не отправил его в карантин.\n\n2. Убедись, что у тебя Windows 10/11 x64 и есть интернет.\n\n3. Попробуй запустить от имени администратора.\n\n4. Скачай последнюю версию.\n\nНе помогло? Пришли скриншот ошибки в [Discord](cfg:discordUrl).",
+            "es": "1. Comprueba que el antivirus no haya borrado ni puesto en cuarentena el archivo.\n\n2. Asegúrate de tener Windows 10/11 x64 y conexión a internet.\n\n3. Prueba a ejecutarlo como administrador.\n\n4. Descarga la última versión.\n\n¿Sigue sin funcionar? Envía una captura del error en [Discord](cfg:discordUrl).",
+            "it": "1. Controlla che l'antivirus non abbia eliminato o messo in quarantena il file.\n\n2. Assicurati di avere Windows 10/11 x64 e una connessione a internet.\n\n3. Prova a eseguirlo come amministratore.\n\n4. Scarica l'ultima versione.\n\nAncora niente? Manda uno screenshot dell'errore su [Discord](cfg:discordUrl).",
+            "fr": "1. Vérifiez que votre antivirus n'a pas supprimé ou mis en quarantaine le fichier.\n\n2. Assurez-vous d'avoir Windows 10/11 x64 et une connexion internet.\n\n3. Essayez de le lancer en tant qu'administrateur.\n\n4. Téléchargez la dernière version.\n\nToujours bloqué ? Envoyez une capture de l'erreur sur [Discord](cfg:discordUrl)."
+          }
+        },
+        {
+          "id": "latest-version",
+          "q": {
+            "en": "Where do I get the latest version?",
+            "ru": "Где скачать последнюю версию?",
+            "es": "¿Dónde consigo la última versión?",
+            "it": "Dove trovo l'ultima versione?",
+            "fr": "Où trouver la dernière version ?"
+          },
+          "a": {
+            "en": "The Download button on the [home page](index.html) always leads to the latest version. The version number and update date are shown right under it.",
+            "ru": "Кнопка Download на [главной](index.html) всегда ведёт на последнюю версию. Номер версии и дата обновления указаны прямо под ней.",
+            "es": "El botón Descargar de la [página de inicio](index.html) siempre lleva a la última versión. Justo debajo aparecen el número de versión y la fecha de actualización.",
+            "it": "Il pulsante Scarica nella [home](index.html) porta sempre all'ultima versione. Subito sotto trovi il numero di versione e la data di aggiornamento.",
+            "fr": "Le bouton Télécharger de la [page d'accueil](index.html) mène toujours à la dernière version. Le numéro de version et la date de mise à jour sont indiqués juste en dessous."
+          }
+        }
+      ]
+    },
+    {
+      "id": "game",
+      "title": {
+        "en": "The game",
+        "ru": "Игра",
+        "es": "El juego",
+        "it": "Il gioco",
+        "fr": "Le jeu"
+      },
+      "items": [
+        {
+          "id": "how-to-play",
+          "teaser": true,
+          "q": {
+            "en": "How do I play? Do I need the original Project Playtime?",
+            "ru": "Как играть? Нужна ли оригинальная Project Playtime?",
+            "es": "¿Cómo se juega? ¿Necesito el Project Playtime original?",
+            "it": "Come si gioca? Serve il Project Playtime originale?",
+            "fr": "Comment jouer ? Faut-il le Project Playtime original ?"
+          },
+          "a": {
+            "en": "Install the launcher, run it and press Play. The exact requirements for the current build are described in the install guide in [Guides](guides.html).",
+            "ru": "Установи лаунчер, запусти его и нажми Play. Точные требования для текущей сборки описаны в гайде по установке в разделе [Гайды](guides.html).",
+            "es": "Instala el launcher, ábrelo y pulsa Play. Los requisitos exactos de la versión actual se explican en la guía de instalación en [Guías](guides.html).",
+            "it": "Installa il launcher, avvialo e premi Play. I requisiti esatti della build attuale sono descritti nella guida all'installazione in [Guide](guides.html).",
+            "fr": "Installez le launcher, ouvrez-le et cliquez sur Play. Les prérequis exacts de la version actuelle sont décrits dans le guide d'installation, dans [Guides](guides.html)."
+          }
+        },
+        {
+          "id": "versions",
+          "q": {
+            "en": "Does it work with the Steam version?",
+            "ru": "Работает ли со Steam-версией?",
+            "es": "¿Funciona con la versión de Steam?",
+            "it": "Funziona con la versione Steam?",
+            "fr": "Est-ce compatible avec la version Steam ?"
+          },
+          "a": {
+            "en": "Steam is required for the launcher to work.",
+            "ru": "Steam обязателен для работы лаунчера.",
+            "es": "Se necesita Steam para que el launcher funcione.",
+            "it": "Steam è obbligatorio per far funzionare il launcher.",
+            "fr": "Steam est indispensable au fonctionnement du launcher."
+          }
+        },
+        {
+          "id": "modes",
+          "q": {
+            "en": "Which game modes are supported?",
+            "ru": "Какие режимы поддерживаются?",
+            "es": "¿Qué modos de juego están disponibles?",
+            "it": "Quali modalità di gioco sono supportate?",
+            "fr": "Quels modes de jeu sont pris en charge ?"
+          },
+          "a": {
+            "en": "Ask in [Discord](cfg:discordUrl) about what already works and what is coming.",
+            "ru": "Что уже работает и что появится позже, спрашивай в [Discord](cfg:discordUrl).",
+            "es": "Pregunta en [Discord](cfg:discordUrl) qué funciona ya y qué está por llegar.",
+            "it": "Chiedi su [Discord](cfg:discordUrl) cosa funziona già e cosa arriverà.",
+            "fr": "Demandez sur [Discord](cfg:discordUrl) ce qui fonctionne déjà et ce qui arrive."
+          }
+        },
+        {
+          "id": "bugs",
+          "q": {
+            "en": "Lags or crashes: where do I report them?",
+            "ru": "Лаги и вылеты: куда писать?",
+            "es": "Lag o cierres: ¿dónde los reporto?",
+            "it": "Lag o crash: dove li segnalo?",
+            "fr": "Lags ou plantages : où les signaler ?"
+          },
+          "a": {
+            "en": "Write in [Discord](cfg:discordUrl). Include the launcher version, what you were doing when it happened and a screenshot if you can.",
+            "ru": "Пиши в [Discord](cfg:discordUrl). Укажи версию лаунчера, что ты делал в момент проблемы и, если можешь, приложи скриншот.",
+            "es": "Escribe en [Discord](cfg:discordUrl). Indica la versión del launcher, qué estabas haciendo cuando pasó y, si puedes, adjunta una captura.",
+            "it": "Scrivi su [Discord](cfg:discordUrl). Indica la versione del launcher, cosa stavi facendo quando è successo e, se puoi, allega uno screenshot.",
+            "fr": "Écrivez sur [Discord](cfg:discordUrl). Précisez la version du launcher, ce que vous faisiez à ce moment-là et joignez si possible une capture."
+          }
+        }
+      ]
+    },
+    {
+      "id": "account",
+      "title": {
+        "en": "Account and progress",
+        "ru": "Аккаунт и прогресс",
+        "es": "Cuenta y progreso",
+        "it": "Account e progressi",
+        "fr": "Compte et progression"
+      },
+      "items": [
+        {
+          "id": "account-needed",
+          "q": {
+            "en": "Do I need a Steam or Mob account?",
+            "ru": "Нужен ли аккаунт Steam?",
+            "es": "¿Necesito una cuenta de Steam?",
+            "it": "Serve un account Steam?",
+            "fr": "Faut-il un compte Steam ?"
+          },
+          "a": {
+            "en": "Necessarily.",
+            "ru": "Обязательно.",
+            "es": "Sí, es obligatorio.",
+            "it": "Sì, è obbligatorio.",
+            "fr": "Oui, c'est obligatoire."
+          }
+        },
+        {
+          "id": "progress-storage",
+          "q": {
+            "en": "Where is my progress stored?",
+            "ru": "Где хранится мой прогресс?",
+            "es": "¿Dónde se guarda mi progreso?",
+            "it": "Dove sono salvati i miei progressi?",
+            "fr": "Où ma progression est-elle enregistrée ?"
+          },
+          "a": {
+            "en": "Your progress is stored on the Revival servers and tied to your account, not to your PC.",
+            "ru": "Прогресс хранится на серверах Revival и привязан к твоему аккаунту, а не к компьютеру.",
+            "es": "Tu progreso se guarda en los servidores de Revival y está vinculado a tu cuenta, no a tu PC.",
+            "it": "I progressi sono salvati sui server di Revival e legati al tuo account, non al tuo PC.",
+            "fr": "Votre progression est enregistrée sur les serveurs de Revival et liée à votre compte, pas à votre PC."
+          }
+        },
+        {
+          "id": "lost-progress",
+          "q": {
+            "en": "I lost my progress. What now?",
+            "ru": "Потерял прогресс. Что делать?",
+            "es": "He perdido mi progreso. ¿Qué hago?",
+            "it": "Ho perso i progressi. E adesso?",
+            "fr": "J'ai perdu ma progression. Que faire ?"
+          },
+          "a": {
+            "en": "Write in [Discord](cfg:discordUrl) and tell us your nickname and roughly when it happened. We'll look into it.",
+            "ru": "Напиши в [Discord](cfg:discordUrl): укажи свой ник и примерное время, когда это случилось. Мы разберёмся.",
+            "es": "Escribe en [Discord](cfg:discordUrl) y dinos tu apodo y cuándo ocurrió aproximadamente. Lo revisaremos.",
+            "it": "Scrivi su [Discord](cfg:discordUrl) indicando il tuo nickname e più o meno quando è successo. Controlleremo.",
+            "fr": "Écrivez sur [Discord](cfg:discordUrl) en indiquant votre pseudo et le moment approximatif. Nous regarderons ça."
+          }
+        },
+        {
+          "id": "toybox",
+          "q": {
+            "en": "How do Toy Box and seasons work?",
+            "ru": "Как работают Toy Box и сезоны?",
+            "es": "¿Cómo funcionan Toy Box y las temporadas?",
+            "it": "Come funzionano Toy Box e le stagioni?",
+            "fr": "Comment fonctionnent Toy Box et les saisons ?"
+          },
+          "a": {
+            "en": "Toy Box is the seasonal progression track with a battle pass. Play matches, earn XP and unlock a reward on every level. When a season ends, a new one begins.",
+            "ru": "Toy Box — сезонная система прогресса с боевым пропуском. Играй матчи, получай опыт и открывай награду на каждом уровне. Когда сезон заканчивается, начинается новый.",
+            "es": "Toy Box es el sistema de progresión por temporadas con pase de batalla. Juega partidas, gana XP y desbloquea una recompensa en cada nivel. Cuando termina una temporada, empieza otra.",
+            "it": "Toy Box è il percorso di progressione stagionale con pass battaglia. Gioca partite, guadagna XP e sblocca una ricompensa a ogni livello. Quando finisce una stagione ne inizia un'altra.",
+            "fr": "Toy Box est le système de progression saisonnier avec un passe de combat. Jouez des parties, gagnez de l'XP et débloquez une récompense à chaque niveau. Quand une saison se termine, une nouvelle commence."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tournaments",
+      "title": {
+        "en": "Tournaments and leaderboards",
+        "ru": "Турниры и топы",
+        "es": "Torneos y clasificaciones",
+        "it": "Tornei e classifiche",
+        "fr": "Tournois et classements"
+      },
+      "items": [
+        {
+          "id": "get-in-top",
+          "q": {
+            "en": "How do I get into the top?",
+            "ru": "Как попасть в топ?",
+            "es": "¿Cómo entro en el top?",
+            "it": "Come entro in classifica?",
+            "fr": "Comment entrer dans le top ?"
+          },
+          "a": {
+            "en": "Play matches and earn points. Leaderboards are sorted by points, and squads have their own ranking. (but this may change in the future)",
+            "ru": "Играй матчи и зарабатывай очки. Топы сортируются по очкам, у сквадов есть отдельный рейтинг. (но в будущем это может измениться)",
+            "es": "Juega partidas y consigue puntos. Las clasificaciones se ordenan por puntos y los escuadrones tienen la suya propia (aunque esto puede cambiar en el futuro).",
+            "it": "Gioca partite e guadagna punti. Le classifiche sono ordinate per punti e le squadre ne hanno una separata (ma in futuro potrebbe cambiare).",
+            "fr": "Jouez des parties et gagnez des points. Les classements sont triés par points et les escouades ont le leur (cela pourrait changer à l'avenir)."
+          }
+        },
+        {
+          "id": "blue-points",
+          "q": {
+            "en": "How are points (the blue ones) counted?",
+            "ru": "Как считаются points (синие)?",
+            "es": "¿Cómo se calculan los points (los azules)?",
+            "it": "Come si calcolano i points (quelli blu)?",
+            "fr": "Comment sont comptés les points (les bleus) ?"
+          },
+          "a": {
+            "en": "Blue points are the ranking currency of tournaments. You earn them for wins. The exact formula may change between seasons.",
+            "ru": "Синие points - рейтинговая валюта турниров. Их дают за победы. Точная формула может меняться между сезонами.",
+            "es": "Los points azules son la moneda de clasificación de los torneos. Se ganan con las victorias. La fórmula exacta puede cambiar entre temporadas.",
+            "it": "I points blu sono la valuta di classifica dei tornei. Si ottengono vincendo. La formula esatta può cambiare tra una stagione e l'altra.",
+            "fr": "Les points bleus sont la monnaie de classement des tournois. On les gagne avec les victoires. La formule exacte peut changer d'une saison à l'autre."
+          }
+        },
+        {
+          "id": "sus-matches",
+          "q": {
+            "en": "What are sus matches?",
+            "ru": "Что за sus matches?",
+            "es": "¿Qué son las sus matches?",
+            "it": "Cosa sono le sus matches?",
+            "fr": "Que sont les sus matches ?"
+          },
+          "a": {
+            "en": "Matches that look suspicious are flagged by the system and may not count. We don't share the details so the checks can't be worked around.",
+            "ru": "Подозрительные матчи помечаются системой и могут не засчитываться. Подробности мы не раскрываем, чтобы проверки нельзя было обойти.",
+            "es": "El sistema marca las partidas sospechosas y puede que no cuenten. No damos detalles para que no se puedan burlar los controles.",
+            "it": "Le partite sospette vengono segnalate dal sistema e potrebbero non essere conteggiate. Non riveliamo i dettagli per evitare che i controlli vengano aggirati.",
+            "fr": "Les parties suspectes sont signalées par le système et peuvent ne pas être comptées. Nous ne donnons pas de détails pour éviter que les contrôles soient contournés."
+          }
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": {
+        "en": "Legal",
+        "ru": "Юридическое",
+        "es": "Aspectos legales",
+        "it": "Note legali",
+        "fr": "Mentions légales"
+      },
+      "items": [
+        {
+          "id": "is-legal",
+          "q": {
+            "en": "Is this legal?",
+            "ru": "Это законно?",
+            "es": "¿Es legal?",
+            "it": "È legale?",
+            "fr": "Est-ce légal ?"
+          },
+          "a": {
+            "en": "Revival is an unofficial fan project. It is not affiliated with Mob Entertainment. All rights to Project: Playtime, its name, characters and assets belong to their owners.",
+            "ru": "Revival - неофициальный фанатский проект. Он не связан с Mob Entertainment. Все права на Project: Playtime, его название, персонажей и материалы принадлежат их владельцам.",
+            "es": "Revival es un proyecto no oficial hecho por fans. No está afiliado a Mob Entertainment. Todos los derechos sobre Project: Playtime, su nombre, personajes y materiales pertenecen a sus propietarios.",
+            "it": "Revival è un progetto non ufficiale creato dai fan. Non è affiliato a Mob Entertainment. Tutti i diritti su Project: Playtime, il suo nome, i personaggi e i materiali appartengono ai rispettivi proprietari.",
+            "fr": "Revival est un projet de fans non officiel. Il n'est pas affilié à Mob Entertainment. Tous les droits sur Project: Playtime, son nom, ses personnages et ses contenus appartiennent à leurs propriétaires."
+          }
+        },
+        {
+          "id": "monetization",
+          "q": {
+            "en": "Do you make money from the project?",
+            "ru": "Вы монетизируете проект?",
+            "es": "¿Ganáis dinero con el proyecto?",
+            "it": "Guadagnate con il progetto?",
+            "fr": "Gagnez-vous de l'argent avec le projet ?"
+          },
+          "a": {
+            "en": "No. Revival is a fan project and doesn't sell anything.",
+            "ru": "Нет. Revival - фанатский проект, мы ничего не продаём.",
+            "es": "No. Revival es un proyecto de fans y no vende nada.",
+            "it": "No. Revival è un progetto dei fan e non vende nulla.",
+            "fr": "Non. Revival est un projet de fans et ne vend rien."
+          }
+        },
+        {
+          "id": "dmca",
+          "q": {
+            "en": "What happens if Mob sends a DMCA notice?",
+            "ru": "Что будет, если Mob пришлёт DMCA?",
+            "es": "¿Qué pasa si Mob envía un aviso DMCA?",
+            "it": "Cosa succede se Mob invia una richiesta DMCA?",
+            "fr": "Que se passe-t-il si Mob envoie une notification DMCA ?"
+          },
+          "a": {
+            "en": "It will be a war.",
+            "ru": "Это будет война.",
+            "es": "Habrá guerra.",
+            "it": "Sarà guerra.",
+            "fr": "Ce sera la guerre."
+          }
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "title": {
+        "en": "Other",
+        "ru": "Прочее",
+        "es": "Otros",
+        "it": "Altro",
+        "fr": "Divers"
+      },
+      "items": [
+        {
+          "id": "contact",
+          "q": {
+            "en": "How do I contact the developer?",
+            "ru": "Как связаться с разработчиком?",
+            "es": "¿Cómo contacto con el desarrollador?",
+            "it": "Come contatto lo sviluppatore?",
+            "fr": "Comment contacter le développeur ?"
+          },
+          "a": {
+            "en": "The fastest way is [Discord](cfg:discordUrl).",
+            "ru": "Быстрее всего через [Discord](cfg:discordUrl).",
+            "es": "La forma más rápida es [Discord](cfg:discordUrl).",
+            "it": "Il modo più rapido è [Discord](cfg:discordUrl).",
+            "fr": "Le plus rapide est de passer par [Discord](cfg:discordUrl)."
+          }
+        },
+        {
+          "id": "community",
+          "q": {
+            "en": "Where is the community?",
+            "ru": "Где сообщество?",
+            "es": "¿Dónde está la comunidad?",
+            "it": "Dov'è la community?",
+            "fr": "Où se trouve la communauté ?"
+          },
+          "a": {
+            "en": "Chat and news are in [Discord](cfg:discordUrl), video guides are on [YouTube](cfg:youtubeUrl).",
+            "ru": "Общение и новости в [Discord](cfg:discordUrl), видеогайды на [YouTube](cfg:youtubeUrl).",
+            "es": "El chat y las noticias están en [Discord](cfg:discordUrl); las videoguías, en [YouTube](cfg:youtubeUrl).",
+            "it": "Chat e notizie sono su [Discord](cfg:discordUrl), le video guide su [YouTube](cfg:youtubeUrl).",
+            "fr": "Les discussions et les actualités sont sur [Discord](cfg:discordUrl), les guides vidéo sur [YouTube](cfg:youtubeUrl)."
+          }
+        },
+        {
+          "id": "help",
+          "q": {
+            "en": "How can I help the project?",
+            "ru": "Как помочь проекту?",
+            "es": "¿Cómo puedo ayudar al proyecto?",
+            "it": "Come posso aiutare il progetto?",
+            "fr": "Comment aider le projet ?"
+          },
+          "a": {
+            "en": "Report bugs, suggest ideas, share Revival with friends and help newcomers in [Discord](cfg:discordUrl).",
+            "ru": "Сообщай о багах, предлагай идеи, рассказывай о Revival друзьям и помогай новичкам в [Discord](cfg:discordUrl).",
+            "es": "Reporta errores, propón ideas, comparte Revival con tus amigos y ayuda a los nuevos en [Discord](cfg:discordUrl).",
+            "it": "Segnala bug, proponi idee, fai conoscere Revival agli amici e aiuta i nuovi arrivati su [Discord](cfg:discordUrl).",
+            "fr": "Signalez les bugs, proposez des idées, faites connaître Revival à vos amis et aidez les nouveaux sur [Discord](cfg:discordUrl)."
+          }
+        },
+        {
+          "id": "safety",
+          "teaser": true,
+          "q": {
+            "en": "Is it safe? What does it do to my PC?",
+            "ru": "Это безопасно? Что оно делает с моим ПК?",
+            "es": "¿Es seguro? ¿Qué hace en mi PC?",
+            "it": "È sicuro? Cosa fa al mio PC?",
+            "fr": "Est-ce sûr ? Que fait-il sur mon PC ?"
+          },
+          "a": {
+            "en": "Revival redirects only one domain - `api.emob.dev` - to `127.0.0.1` through the hosts file. That means the game talks to a local server instead of the dead official one. We don't touch Steam, your browser, your bank or anything else. We don't read your passwords. The certificate is local (made with mkcert) and only exists because the game talks over HTTPS. You can remove it at any time — see the uninstall guide in [Guides](guides.html).",
+            "ru": "Revival перенаправляет только один домен - `api.emob.dev` - на `127.0.0.1` через файл hosts. Это значит, что игра обращается к локальному серверу вместо мёртвого официального. Мы не трогаем Steam, браузер, банки и вообще ничего лишнего. Мы не читаем твои пароли. Сертификат локальный (сделан через mkcert) и нужен только потому, что игра ходит по HTTPS. Его можно удалить в любой момент — смотри гайд по удалению в разделе [Гайды](guides.html).",
+            "es": "Revival redirige un solo dominio - `api.emob.dev` - a `127.0.0.1` mediante el archivo hosts. Así el juego habla con un servidor local en lugar del oficial, que ya no existe. No tocamos Steam, tu navegador, tu banco ni nada más. No leemos tus contraseñas. El certificado es local (creado con mkcert) y solo existe porque el juego se comunica por HTTPS. Puedes eliminarlo cuando quieras: mira la guía de desinstalación en [Guías](guides.html).",
+            "it": "Revival reindirizza un solo dominio - `api.emob.dev` - a `127.0.0.1` tramite il file hosts. Così il gioco comunica con un server locale invece di quello ufficiale, ormai spento. Non tocchiamo Steam, il browser, la banca o altro. Non leggiamo le tue password. Il certificato è locale (creato con mkcert) ed esiste solo perché il gioco comunica via HTTPS. Puoi rimuoverlo quando vuoi: vedi la guida alla disinstallazione in [Guide](guides.html).",
+            "fr": "Revival redirige un seul domaine - `api.emob.dev` - vers `127.0.0.1` via le fichier hosts. Le jeu communique ainsi avec un serveur local au lieu du serveur officiel disparu. Nous ne touchons ni à Steam, ni à votre navigateur, ni à votre banque, ni à rien d'autre. Nous ne lisons pas vos mots de passe. Le certificat est local (créé avec mkcert) et n'existe que parce que le jeu communique en HTTPS. Vous pouvez le supprimer à tout moment : voir le guide de désinstallation dans [Guides](guides.html)."
+          }
+        },
+        {
+          "id": "uac",
+          "teaser": true,
+          "q": {
+            "en": "Why does it ask for admin rights?",
+            "ru": "Почему он просит права администратора?",
+            "es": "¿Por qué pide permisos de administrador?",
+            "it": "Perché chiede i permessi di amministratore?",
+            "fr": "Pourquoi demande-t-il les droits administrateur ?"
+          },
+          "a": {
+            "en": "Two things need admin rights: editing the hosts file and installing the local certificate. That's it. It's not \"full access to your PC\" - it's two specific actions that Windows only allows with elevation. After the first launch they never appear again.",
+            "ru": "Две вещи требуют прав администратора: правка файла hosts и установка локального сертификата. И всё. Это не «доступ ко всему ПК» - это два конкретных действия, которые Windows разрешает только с повышением прав. После первого запуска они больше не появляются.",
+            "es": "Dos cosas requieren permisos de administrador: editar el archivo hosts e instalar el certificado local. Nada más. No es «acceso total a tu PC»: son dos acciones concretas que Windows solo permite con privilegios elevados. Después del primer inicio no vuelven a aparecer.",
+            "it": "Due operazioni richiedono i permessi di amministratore: modificare il file hosts e installare il certificato locale. Tutto qui. Non è «accesso completo al PC»: sono due azioni precise che Windows consente solo con privilegi elevati. Dopo il primo avvio non compaiono più.",
+            "fr": "Deux choses les exigent : modifier le fichier hosts et installer le certificat local. C'est tout. Ce n'est pas un « accès total à votre PC » : ce sont deux actions précises que Windows n'autorise qu'avec élévation. Après le premier lancement, elles ne réapparaissent plus."
+          }
+        },
+        {
+          "id": "uninstall",
+          "teaser": true,
+          "q": {
+            "en": "How do I uninstall it completely?",
+            "ru": "Как полностью удалить?",
+            "es": "¿Cómo lo desinstalo por completo?",
+            "it": "Come lo disinstallo completamente?",
+            "fr": "Comment le désinstaller complètement ?"
+          },
+          "a": {
+            "en": "1. Delete the launcher folder.\n\n2. Open `C:\\Windows\\System32\\drivers\\etc\\hosts` in Notepad (as admin) and remove the line `127.0.0.1 api.emob.dev`.\n\n3. Press Win+R, type `certlm.msc`, go to Trusted Root Certification Authorities → Certificates, find \"mkcert development CA\" and delete it.\n\nThat's it — no traces left. A video version is in [Guides](guides.html).",
+            "ru": "1. Удали папку лаунчера.\n\n2. Открой `C:\\Windows\\System32\\drivers\\etc\\hosts` в блокноте (от админа) и удали строку `127.0.0.1 api.emob.dev`.\n\n3. Нажми Win+R, введи `certlm.msc`, перейди в Доверенные корневые центры сертификации → Сертификаты, найди «mkcert development CA» и удали.\n\nВсё — следов не остаётся. Видео-версия в разделе [Гайды](guides.html).",
+            "es": "1. Borra la carpeta del launcher.\n\n2. Abre `C:\\Windows\\System32\\drivers\\etc\\hosts` con el Bloc de notas (como administrador) y elimina la línea `127.0.0.1 api.emob.dev`.\n\n3. Pulsa Win+R, escribe `certlm.msc`, ve a Entidades de certificación raíz de confianza → Certificados, busca \"mkcert development CA\" y elimínalo.\n\nListo, sin rastros. Hay una versión en vídeo en [Guías](guides.html).",
+            "it": "1. Elimina la cartella del launcher.\n\n2. Apri `C:\\Windows\\System32\\drivers\\etc\\hosts` con il Blocco note (come amministratore) e rimuovi la riga `127.0.0.1 api.emob.dev`.\n\n3. Premi Win+R, digita `certlm.msc`, vai in Autorità di certificazione radice attendibili → Certificati, trova \"mkcert development CA\" ed eliminalo.\n\nFatto, non resta traccia. Una versione video è in [Guide](guides.html).",
+            "fr": "1. Supprimez le dossier du launcher.\n\n2. Ouvrez `C:\\Windows\\System32\\drivers\\etc\\hosts` avec le Bloc-notes (en administrateur) et supprimez la ligne `127.0.0.1 api.emob.dev`.\n\n3. Appuyez sur Win+R, tapez `certlm.msc`, allez dans Autorités de certification racines de confiance → Certificats, trouvez « mkcert development CA » et supprimez-le.\n\nC'est tout, sans aucune trace. Une version vidéo se trouve dans [Guides](guides.html)."
+          }
+        },
+        {
+          "id": "steam-ban",
+          "teaser": true,
+          "q": {
+            "en": "Will I get banned in Steam?",
+            "ru": "Меня забанят в Steam?",
+            "es": "¿Me banearán en Steam?",
+            "it": "Verrò bannato su Steam?",
+            "fr": "Vais-je être banni de Steam ?"
+          },
+          "a": {
+            "en": "No. Steam lobbies and matchmaking are not touched at all - they still work through Valve's own servers. Revival only replaces the dead backend. You don't modify the game files through Steam, and VAC has nothing to do with this.",
+            "ru": "Нет. Steam-лобби и матчмейкинг вообще не трогаются - они работают через серверы самой Valve. Revival заменяет только мёртвый бэкенд. Ты не меняешь файлы игры через Steam, и VAC тут ни при чём.",
+            "es": "No. Los lobbies y el emparejamiento de Steam no se tocan: siguen funcionando con los servidores de Valve. Revival solo sustituye el backend desaparecido. No modificas los archivos del juego a través de Steam y VAC no tiene nada que ver.",
+            "it": "No. Le lobby e il matchmaking di Steam non vengono toccati: funzionano ancora tramite i server di Valve. Revival sostituisce solo il backend ormai spento. Non modifichi i file del gioco tramite Steam e VAC non c'entra.",
+            "fr": "Non. Les salons et le matchmaking Steam ne sont pas touchés : ils passent toujours par les serveurs de Valve. Revival remplace uniquement le backend disparu. Vous ne modifiez pas les fichiers du jeu via Steam et VAC n'est pas concerné."
+          }
+        }
+      ]
+    }
+  ]
+}

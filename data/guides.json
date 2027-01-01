@@ -1,0 +1,23 @@
+{
+  "guides": [
+    {
+      "id": "install",
+      "category": "newbie",
+      "youtubeId": "",
+      "title": {
+        "en": "How to install and launch Revival",
+        "ru": "Как установить и запустить Revival",
+        "es": "Cómo instalar e iniciar Revival",
+        "it": "Come installare e avviare Revival",
+        "fr": "Comment installer et lancer Revival"
+      },
+      "desc": {
+        "en": "From downloading the file to your first launch.",
+        "ru": "От скачивания файла до первого запуска.",
+        "es": "Desde la descarga del archivo hasta el primer inicio.",
+        "it": "Dal download del file al primo avvio.",
+        "fr": "Du téléchargement du fichier au premier lancement."
+      }
+    }
+  ]
+}
