@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.home">Revival: Project Playtime is back online</title>
+  <meta name="description" content="Revival is a fan revival of Project Playtime after the official servers were shut down. Download the launcher for Windows.">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta property="og:title" content="Revival">
+  <meta property="og:description" content="Project Playtime is back online.">
+  <meta property="og:image" content="assets/og.png">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Unbounded:wght@500;700;800;900&subset=cyrillic,latin&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body data-page="home">
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Revival"><img src="assets/logo.png" alt="" width="40" height="40"><span>Revival</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" data-i18n-aria="nav.menu"></button>
+    <nav class="nav" id="nav">
+      <a class="nav__link" data-nav="home" href="index.html" data-i18n="nav.home">Home</a>
+      <a class="nav__link" data-nav="guides" href="guides.html" data-i18n="nav.guides">Guides</a>
+      <a class="nav__link" data-nav="faq" href="faq.html" data-i18n="nav.faq">FAQ</a>
+      <div class="lang" role="group" data-i18n-aria="nav.lang"><button type="button" data-lang="en">EN</button><button type="button" data-lang="ru">RU</button><button type="button" data-lang="es">ES</button><button type="button" data-lang="it">IT</button><button type="button" data-lang="fr">FR</button></div>
+      <a class="btn btn--small btn--blue" data-href="discordUrl" href="#" data-i18n="nav.discord">Discord</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero hero--home">
+    <video class="hero__video" autoplay muted loop playsinline preload="auto" aria-hidden="true"><source src="assets/bg.mp4" type="video/mp4"></video>
+    <div class="hero__shade"></div>
+    <div class="wrap hero__inner">
+      <h1 class="wordmark" aria-label="Revival">
+        <span class="ch" style="--i:0" aria-hidden="true">R</span><span class="ch" style="--i:1" aria-hidden="true">e</span><span class="ch" style="--i:2" aria-hidden="true">v</span><span class="ch" style="--i:3" aria-hidden="true">i</span><span class="ch" style="--i:4" aria-hidden="true">v</span><span class="ch" style="--i:5" aria-hidden="true">a</span><span class="ch" style="--i:6" aria-hidden="true">l</span>
+      </h1>
+      <p class="hero__tag" data-i18n="hero.tag">Project Playtime is back online.</p>
+      <p class="hero__desc" data-i18n="hero.desc">A revival of Project Playtime after the official servers were shut down.</p>
+      <div class="hero__cta">
+        <a class="btn btn--big" data-href="downloadUrl" data-download href="#"><span data-icon="download" data-icon-class="icon"></span><span data-i18n="hero.download">Download for Windows</span></a>
+        <ul class="build">
+          <li><b data-cfg="version"></b><small data-i18n="hero.version">Version</small></li>
+          <li><b data-cfg="size"></b><small data-i18n="hero.size">File size</small></li>
+          <li><b data-cfg="updated"></b><small data-i18n="hero.updated">Updated</small></li>
+        </ul>
+        <a class="hero__help" href="faq.html" data-i18n="hero.help">Not working? Check the FAQ</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee">
+      <ul><li>Toy Box</li><li>Shop</li><li>Tournaments</li><li>Daily Rewards</li><li>Messages</li><li>Friends</li><li>Squads</li></ul>
+      <ul><li>Toy Box</li><li>Shop</li><li>Tournaments</li><li>Daily Rewards</li><li>Messages</li><li>Friends</li><li>Squads</li></ul>
+    </div>
+  </div>
+
+  <section class="section" id="features">
+    <div class="wrap">
+      <h2 class="section__title reveal" data-i18n="features.title">What's inside</h2>
+      <div class="bento stagger">
+        <article class="patch tile tile--red tile--toybox reveal">
+          <svg class="icon tile__big" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z"/><path d="m3 7 9 5 9-5M12 12v10"/></svg>
+          <div class="tile__icon" data-icon="toybox"></div>
+          <h3 data-i18n="features.toybox.t">Toy Box</h3>
+          <p data-i18n="features.toybox.d"></p>
+        </article>
+        <article class="patch tile tile--yellow tile--shop reveal">
+          <div class="tile__icon" data-icon="shop"></div>
+          <h3 data-i18n="features.shop.t">Shop</h3>
+          <p data-i18n="features.shop.d"></p>
+        </article>
+        <article class="patch tile tile--blue tile--tour reveal">
+          <div class="tile__icon" data-icon="trophy"></div>
+          <h3 data-i18n="features.tour.t">Tournaments</h3>
+          <p data-i18n="features.tour.d"></p>
+        </article>
+        <article class="patch tile tile--white tile--daily reveal">
+          <div class="tile__icon" data-icon="gift"></div>
+          <h3 data-i18n="features.daily.t">Daily Rewards</h3>
+          <p data-i18n="features.daily.d"></p>
+        </article>
+        <article class="patch tile tile--dark tile--social reveal">
+          <div class="tile__icon" data-icon="chat"></div>
+          <h3 data-i18n="features.social.t">Messages, Friends, Squads</h3>
+          <p data-i18n="features.social.d"></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="seam reveal" aria-hidden="true"></div>
+
+  <section class="section" id="requirements">
+    <div class="wrap">
+      <h2 class="section__title reveal" data-i18n="req.title">System requirements</h2>
+      <div class="req stagger">
+        <div class="req__item reveal"><span data-icon="monitor"></span><div><small data-i18n="req.os">System</small><b data-i18n="req.os.v">Windows 10/11 x64</b></div></div>
+        <div class="req__item reveal"><span data-icon="disk"></span><div><small data-i18n="req.disk">Disk space</small><b data-cfg="diskSpace"></b></div></div>
+        <div class="req__item reveal"><span data-icon="wifi"></span><div><small data-i18n="req.net">Internet</small><b data-i18n="req.net.v">Required</b></div></div>
+      </div>
+      <p class="req__note reveal"><span data-icon="shield"></span><span data-i18n="req.av">Antivirus complains about the file?</span> <a href="faq.html#antivirus" data-i18n="req.av.link">Here's what to do</a></p>
+    </div>
+  </section>
+
+  <div class="seam reveal" aria-hidden="true"></div>
+
+  <section class="section" id="faq-section">
+    <div class="wrap">
+      <h2 class="section__title reveal" data-i18n="teaser.title">Common questions</h2>
+      <div class="qa-list stagger" id="faq-teaser"></div>
+      <p class="teaser-more reveal"><a class="btn btn--dark" href="faq.html" data-i18n="teaser.all">All questions</a></p>
+    </div>
+  </section>
+
+  <section class="section cta" id="play">
+    <div class="wrap">
+      <div class="patch tile tile--yellow reveal">
+        <h2 class="cta__title" data-i18n="cta.title">Ready to play?</h2>
+        <p class="cta__desc" data-i18n="cta.desc"></p>
+        <div class="cta__btns">
+          <a class="btn btn--big" data-href="downloadUrl" data-download href="#"><span data-icon="download" data-icon-class="icon"></span><span data-i18n="hero.download">Download for Windows</span></a>
+          <a class="btn btn--big btn--blue" data-href="discordUrl" href="#" data-i18n="cta.discord">Join Discord</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="seam" aria-hidden="true"></div>
+  <div class="wrap footer__grid">
+    <div>
+      <a class="brand" href="index.html" aria-label="Revival"><img src="assets/logo.png" alt="" width="40" height="40"><span>Revival</span></a>
+      <p class="footer__disclaimer" data-i18n="footer.disclaimer"></p>
+    </div>
+    <div>
+      <h2 data-i18n="footer.pages">Pages</h2>
+      <ul>
+        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+        <li><a href="guides.html" data-i18n="nav.guides">Guides</a></li>
+        <li><a href="faq.html" data-i18n="nav.faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 data-i18n="footer.community">Community</h2>
+      <ul>
+        <li><a data-href="discordUrl" href="#" data-i18n="nav.discord">Discord</a></li>
+        <li><a data-href="youtubeUrl" href="#" data-i18n="footer.youtube">YouTube</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
