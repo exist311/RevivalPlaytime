@@ -1,4 +1,3 @@
-/* Словарь статических строк. Динамика (FAQ, гайды) переводится внутри json. */
 window.REVIVAL_I18N = {
   en: {
     "meta.home": "Revival: Project Playtime is back online",
